@@ -93,8 +93,10 @@ public class WebDriverUtility {
 	public WebElement waitForElementoBeVisible(WebDriver driver,By locator, int seconds) {
 		
 		
-		return new  WebDriverWait(driver,Duration.ofSeconds(seconds)).until(ExpectedConditions.visibilityOf(locator));
+		return new  WebDriverWait(driver,Duration.ofSeconds(seconds)).until(ExpectedConditions.visibilityOfElementLocated(locator));
 	}
+	
+	
 	
 	// wait for element to be clickable 
 	
