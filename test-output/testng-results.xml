@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-08T13:30:51 IST" name="Default suite" finished-at="2026-03-08T13:31:31 IST" duration-ms="40256">
+    <groups>
+    </groups>
+    <test started-at="2026-03-08T13:30:51 IST" name="Default test" finished-at="2026-03-08T13:31:31 IST" duration-ms="40256">
+      <class name="com.project.tests.AddProductTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:30:52 IST" name="setUp" finished-at="2026-03-08T13:30:57 IST" duration-ms="5115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:30:57 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:30:59 IST" duration-ms="1574" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pojo.AddProduct@7dffda8b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:30:59 IST" name="logout" finished-at="2026-03-08T13:31:00 IST" duration-ms="483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:00 IST" name="setUp" finished-at="2026-03-08T13:31:04 IST" duration-ms="4357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:04 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:06 IST" duration-ms="1687" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pojo.AddProduct@53d9826f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:06 IST" name="logout" finished-at="2026-03-08T13:31:06 IST" duration-ms="535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:06 IST" name="setUp" finished-at="2026-03-08T13:31:10 IST" duration-ms="4114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:10 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:12 IST" duration-ms="1529" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pojo.AddProduct@62a54948]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:12 IST" name="logout" finished-at="2026-03-08T13:31:12 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:12 IST" name="setUp" finished-at="2026-03-08T13:31:16 IST" duration-ms="4219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:16 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:18 IST" duration-ms="1722" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pojo.AddProduct@5f8a02cf]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:18 IST" name="logout" finished-at="2026-03-08T13:31:19 IST" duration-ms="461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:19 IST" name="setUp" finished-at="2026-03-08T13:31:23 IST" duration-ms="4275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:23 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:25 IST" duration-ms="1701" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pojo.AddProduct@46bb0bdf]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:25 IST" name="logout" finished-at="2026-03-08T13:31:25 IST" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:25 IST" name="setUp" finished-at="2026-03-08T13:31:29 IST" duration-ms="4300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:29 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:31 IST" duration-ms="1689" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pojo.AddProduct@f017dd0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:31 IST" name="logout" finished-at="2026-03-08T13:31:31 IST" duration-ms="378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+      </class> <!-- com.project.tests.AddProductTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

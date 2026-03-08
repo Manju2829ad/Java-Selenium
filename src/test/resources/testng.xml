@@ -1,0 +1,14 @@
+
+<suite name="Ninza CRM Suite">
+
+    <listeners>
+        <listener class-name="listeners.TestListener"/>
+    </listeners>
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.project.tests.LoginTest"/>
+        </classes>
+    </test>
+
+</suite>
