@@ -1,127 +1,471 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+<testng-results ignored="0" total="8" passed="1" failed="7" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-08T13:30:51 IST" name="Default suite" finished-at="2026-03-08T13:31:31 IST" duration-ms="40256">
+  <suite started-at="2026-03-23T22:14:03 IST" name="Ninza CRM Suite" finished-at="2026-03-23T22:25:55 IST" duration-ms="712447">
     <groups>
     </groups>
-    <test started-at="2026-03-08T13:30:51 IST" name="Default test" finished-at="2026-03-08T13:31:31 IST" duration-ms="40256">
+    <test started-at="2026-03-23T22:14:03 IST" name="Login Tests" finished-at="2026-03-23T22:25:55 IST" duration-ms="712447">
+      <class name="com.project.tests.DashBoardTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.DashBoardTest@36ebc363]" started-at="2026-03-23T22:14:03 IST" name="setUp" finished-at="2026-03-23T22:24:57 IST" duration-ms="654088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="logoutTest()[pri:0, instance:com.project.tests.DashBoardTest@36ebc363]" started-at="2026-03-23T22:24:57 IST" name="logoutTest" finished-at="2026-03-23T22:25:03 IST" duration-ms="6179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.project.tests.DashBoardTest@36ebc363]" started-at="2026-03-23T22:25:03 IST" name="tearDown" finished-at="2026-03-23T22:25:03 IST" duration-ms="345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.project.tests.DashBoardTest -->
+      <class name="com.project.tests.CreateCampaignTest">
+        <test-method signature="createCampagin(pojo.CreateCampaign)[pri:0, instance:com.project.tests.CreateCampaignTest@45752059]" started-at="2026-03-23T22:25:03 IST" name="createCampagin" data-provider="createCampaign" finished-at="2026-03-23T22:25:03 IST" duration-ms="0" status="FAIL">
+          <exception class="java.lang.RuntimeException">
+            <message>
+              <![CDATA[java.io.FileNotFoundException: C:\Users\manju(annaiah)\eclipse-workspace\java-selenium\src\test\resources\DDT.xlsx (The system cannot find the file specified)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.RuntimeException: java.io.FileNotFoundException: C:\Users\manju(annaiah)\eclipse-workspace\java-selenium\src\test\resources\DDT.xlsx (The system cannot find the file specified)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:57)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeDataProvider(MethodInvocationHelper.java:157)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:812)
+at org.testng.internal.Parameters.handleParameters(Parameters.java:737)
+at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
+at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:915)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.io.FileNotFoundException: C:\Users\manju(annaiah)\eclipse-workspace\java-selenium\src\test\resources\DDT.xlsx (The system cannot find the file specified)
+at java.base/java.io.FileInputStream.open0(Native Method)
+at java.base/java.io.FileInputStream.open(FileInputStream.java:213)
+at java.base/java.io.FileInputStream.<init>(FileInputStream.java:152)
+at java.base/java.io.FileInputStream.<init>(FileInputStream.java:106)
+at com.project.genericutils.ExcelUtils.getData(ExcelUtils.java:46)
+at dataproviders.CreateCampaignDataProviderClass.getCreateCampaignData(CreateCampaignDataProviderClass.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:84)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodNoCheckedException(MethodInvocationHelper.java:53)
+... 25 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.RuntimeException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createCampagin -->
+      </class> <!-- com.project.tests.CreateCampaignTest -->
       <class name="com.project.tests.AddProductTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:30:52 IST" name="setUp" finished-at="2026-03-08T13:30:57 IST" duration-ms="5115" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:05 IST" name="setUp" finished-at="2026-03-23T22:25:08 IST" duration-ms="3651" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:30:57 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:30:59 IST" duration-ms="1574" status="PASS">
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:08 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-23T22:25:12 IST" duration-ms="3508" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[pojo.AddProduct@7dffda8b]]>
+                <![CDATA[pojo.AddProduct@186d8a71]]>
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at pages.CreateProductPage.selectTheVendor(CreateProductPage.java:86)
+at com.project.tests.AddProductTest.addProduct(AddProductTest.java:80)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProduct -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:30:59 IST" name="logout" finished-at="2026-03-08T13:31:00 IST" duration-ms="483" status="PASS">
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:12 IST" name="logout" finished-at="2026-03-23T22:25:12 IST" duration-ms="355" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logout -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:00 IST" name="setUp" finished-at="2026-03-08T13:31:04 IST" duration-ms="4357" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:12 IST" name="setUp" finished-at="2026-03-23T22:25:16 IST" duration-ms="3321" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:04 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:06 IST" duration-ms="1687" status="PASS">
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:16 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-23T22:25:20 IST" duration-ms="4166" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[pojo.AddProduct@53d9826f]]>
+                <![CDATA[pojo.AddProduct@5d124d29]]>
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at pages.CreateProductPage.selectTheVendor(CreateProductPage.java:86)
+at com.project.tests.AddProductTest.addProduct(AddProductTest.java:80)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProduct -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:06 IST" name="logout" finished-at="2026-03-08T13:31:06 IST" duration-ms="535" status="PASS">
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:20 IST" name="logout" finished-at="2026-03-23T22:25:20 IST" duration-ms="656" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logout -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:06 IST" name="setUp" finished-at="2026-03-08T13:31:10 IST" duration-ms="4114" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:20 IST" name="setUp" finished-at="2026-03-23T22:25:24 IST" duration-ms="3354" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:10 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:12 IST" duration-ms="1529" status="PASS">
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:24 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-23T22:25:29 IST" duration-ms="4714" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[pojo.AddProduct@62a54948]]>
+                <![CDATA[pojo.AddProduct@49232c6f]]>
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at pages.CreateProductPage.selectTheVendor(CreateProductPage.java:86)
+at com.project.tests.AddProductTest.addProduct(AddProductTest.java:80)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProduct -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:12 IST" name="logout" finished-at="2026-03-08T13:31:12 IST" duration-ms="409" status="PASS">
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:29 IST" name="logout" finished-at="2026-03-23T22:25:29 IST" duration-ms="416" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logout -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:12 IST" name="setUp" finished-at="2026-03-08T13:31:16 IST" duration-ms="4219" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:29 IST" name="setUp" finished-at="2026-03-23T22:25:35 IST" duration-ms="6253" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:16 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:18 IST" duration-ms="1722" status="PASS">
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:35 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-23T22:25:39 IST" duration-ms="4108" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[pojo.AddProduct@5f8a02cf]]>
+                <![CDATA[pojo.AddProduct@5203c80f]]>
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at pages.CreateProductPage.selectTheVendor(CreateProductPage.java:86)
+at com.project.tests.AddProductTest.addProduct(AddProductTest.java:80)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProduct -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:18 IST" name="logout" finished-at="2026-03-08T13:31:19 IST" duration-ms="461" status="PASS">
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:39 IST" name="logout" finished-at="2026-03-23T22:25:40 IST" duration-ms="308" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logout -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:19 IST" name="setUp" finished-at="2026-03-08T13:31:23 IST" duration-ms="4275" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:40 IST" name="setUp" finished-at="2026-03-23T22:25:43 IST" duration-ms="3688" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:23 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:25 IST" duration-ms="1701" status="PASS">
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:43 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-23T22:25:47 IST" duration-ms="3407" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[pojo.AddProduct@46bb0bdf]]>
+                <![CDATA[pojo.AddProduct@6ef1c3f7]]>
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at pages.CreateProductPage.selectTheVendor(CreateProductPage.java:86)
+at com.project.tests.AddProductTest.addProduct(AddProductTest.java:80)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProduct -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:25 IST" name="logout" finished-at="2026-03-08T13:31:25 IST" duration-ms="376" status="PASS">
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:47 IST" name="logout" finished-at="2026-03-23T22:25:47 IST" duration-ms="337" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logout -->
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:25 IST" name="setUp" finished-at="2026-03-08T13:31:29 IST" duration-ms="4300" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:47 IST" name="setUp" finished-at="2026-03-23T22:25:51 IST" duration-ms="4294" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:29 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-08T13:31:31 IST" duration-ms="1689" status="PASS">
+        <test-method signature="addProduct(pojo.AddProduct)[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:51 IST" name="addProduct" data-provider="CreateProductDataProvider" finished-at="2026-03-23T22:25:55 IST" duration-ms="3315" status="FAIL">
           <params>
             <param index="0">
               <value>
-                <![CDATA[pojo.AddProduct@f017dd0]]>
+                <![CDATA[pojo.AddProduct@42576db9]]>
               </value>
             </param>
           </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with text: Vendor_33238 - (Electronics)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: driver.version: unknown
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:153)
+at pages.CreateProductPage.selectTheVendor(CreateProductPage.java:86)
+at com.project.tests.AddProductTest.addProduct(AddProductTest.java:80)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addProduct -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@a1153bc]" started-at="2026-03-08T13:31:31 IST" name="logout" finished-at="2026-03-08T13:31:31 IST" duration-ms="378" status="PASS">
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.project.tests.AddProductTest@34e9fd99]" started-at="2026-03-23T22:25:55 IST" name="logout" finished-at="2026-03-23T22:25:55 IST" duration-ms="378" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- logout -->
       </class> <!-- com.project.tests.AddProductTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- Login Tests -->
+  </suite> <!-- Ninza CRM Suite -->
 </testng-results>

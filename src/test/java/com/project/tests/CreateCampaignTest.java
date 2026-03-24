@@ -20,76 +20,8 @@ import pojo.CreateCampaign;
 public class CreateCampaignTest {
 
 	
-	@BeforeMethod()
-	 public void setUp() {
-		
-		System.out.println("Inside the setUp method ");
-		WebDriver driver =  WebDriverFactory.createDriver(ConfigReader.get("browser"));
-		
-		
-		      DriverManager.setDriver(driver);
-		      
-		      driver.manage().window().maximize();
-		      
-		      DriverManager.getDriver().get(ConfigReader.get("base.url"));
-		      
-		      
-		      // Login 
-		      
-		      LoginPage loginPage = new LoginPage();
-		      
-		      loginPage.login("rmgyantra","rmgy@9999");
-     
-	}
 	
-	
-//	
-//	@Test(dataProvider = "createCampaign",
-//			dataProviderClass = CreateCampaignDataProviderClass.class)
-//	public void createCampagin(CreateCampaign data) throws InterruptedException {
-//		
-//		System.out.println("Executing Test case "+data.getTcID());
-//		
-//
-//		 // convert the days into real date 
-//		 
-//		 int days = (int) Double.parseDouble(data.getExpectedDate());
-//		 
-//		 String actualCloseDate= JavaUtility.getFutureDate(days);
-//		 
-// DashBoard dashboard = new DashBoard();
-// 
-// 
-//		 
-//		 Thread.sleep(2000);
-//		                dashboard.getCreateCampaign().click();
-//
-//		       		 CreateCampaignPage createCampaignPage= new  CreateCampaignPage();		                
-//		 
-//		 createCampaignPage.enterCampaignName(data.getCampaignName());
-//		 
-//		 
-//		 createCampaignPage.enterCampaignStatus(data.getCampaignStatus());
-//		 createCampaignPage.enterTargetSize(data.getTargetSize());
-//		 createCampaignPage.enterExpectedDate(actualCloseDate);
-//		 createCampaignPage.enterTargetAudience(data.getTargetAudience());
-//		 Thread.sleep(2000);
-//		 createCampaignPage.enterDescription(data.getDescription());
-//		 
-//		 createCampaignPage.clickSubmit();
-//		 
-//		 
-//		
-//		 
-//		String toastMesage = dashboard.getToastMessage();
-//		 
-//		 
-//		 Assert.assertTrue(toastMesage.equalsIgnoreCase(data.getExpectedResult()));
-//		 
-//		 
-//	}
-//	
-	
+
 	
 	
 	@Test(dataProvider = "createCampaign",
@@ -107,6 +39,7 @@ public class CreateCampaignTest {
 		    // NOW create page object AFTER navigation
 		    CreateCampaignPage createCampaignPage = new CreateCampaignPage();
 
+		    
 		    // Wait for page to load (VERY IMPORTANT)
 		    createCampaignPage.waitForPageToLoad();
 

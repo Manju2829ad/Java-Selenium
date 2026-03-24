@@ -21,28 +21,7 @@ public class AddProductTest {
 
 	
 	
-	@BeforeMethod
-	public void setUp() {
-		
-		
-		WebDriver driver = WebDriverFactory.createDriver(ConfigReader.get("browser"));
-		
-		
-		         DriverManager.setDriver(driver);
-		         
-		         driver.manage().window().maximize();
-		         
-		         
-		         DriverManager.getDriver().get(ConfigReader.get("base.url"));
-		
-		         
-		         LoginPage login = new LoginPage();
-		         
-		         login.login("rmgyantra", "rmgy@9999");
-		         
-		         
-	} 
-	
+
 	
 	
 	@Test(dataProvider="CreateProductDataProvider",

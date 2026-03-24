@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.project.tests.AddProductTest">
+      <class name="com.project.tests.CreateCampaignTest">
         <methods>
           <include name="setUp"/>
           <include name="logout"/>
-          <include name="addProduct"/>
+          <include name="createCampagin"/>
         </methods>
-      </class> <!-- com.project.tests.AddProductTest -->
+      </class> <!-- com.project.tests.CreateCampaignTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

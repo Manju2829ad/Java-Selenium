@@ -1,12 +1,16 @@
 package com.project.genericutils;
 
 import java.io.FileInputStream;
+import java.io.InputStream;
+import java.util.Properties;
 
 import org.apache.poi.sl.usermodel.Sheet;
 import org.apache.poi.ss.usermodel.Cell;
 import org.apache.poi.ss.usermodel.Row;
 import org.apache.poi.ss.usermodel.Workbook;
 import org.apache.poi.ss.usermodel.WorkbookFactory;
+
+
 
 public class ExcelTest {
 
@@ -34,6 +38,51 @@ public class ExcelTest {
 		}
 		
 	} 
+	
+	
+	
+	public static String getPropertyData(String propType) {
+		
+		try { 
+			
+			InputStream iS= ExcelTest.class.getClassLoader().getResourceAsStream("config.properties");
+					
+					
+					
+					
+					Properties prop = new Properties();
+					
+					 prop.load(iS);
+					 
+				       
+					 return switch(propType) {
+					 
+					 case "browser"->prop.getProperty(propType);
+					 
+					 case "url"->prop.getProperty(propType);
+					 
+					 case "username"-> prop.getProperty(propType);
+					 
+					 case "password" ->prop.getProperty(propType);
+					 
+					 
+					 default->  propType+" does not exist ";
+					 
+					 } ;
+					 
+					 
+					 
+			
+		} catch(Exception e) {
+			
+			e.printStackTrace();
+			
+			throw new RuntimeException(e.getMessage()+" dont have the requested prop type "+propType);
+		}
+ 		 
+		
+	}
+	
 	
 	
 	public static Object [] [] getData(String path, String sheetName) throws Exception {

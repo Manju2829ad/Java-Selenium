@@ -20,25 +20,7 @@ public class DashBoardTest {
 
 	
 	
-	@BeforeMethod
-	public void setUp() {
-		
-		WebDriver driver = WebDriverFactory.createDriver(ConfigReader.get("browser"));
-		
-		DriverManager.setDriver(driver);
-		
-		
-		driver.manage().window().maximize();
-		
-		DriverManager.getDriver().get(ConfigReader.get("base.url"));
-		
-		//Login 
-		
-		LoginPage loginPage = new LoginPage();
-		
-	         loginPage.login("rmgyantra", "rmgy@9999") ;
-	}
-	
+
 	
 	
 	@Test(enabled=false ,dataProvider  = "dashboardData",
@@ -69,6 +51,8 @@ public   void dashboardTest(String tcID,String username,String expected) throws 
 	      
 	      dashboardPage.logout();
 }
+	
+	
 	
 	
 	@Test

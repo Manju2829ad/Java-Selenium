@@ -6,6 +6,13 @@
   </listeners>
   <test thread-count="5" name="Login Tests(failed)">
     <classes>
+      <class name="com.project.tests.AddProductTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="logout"/>
+          <include name="addProduct" invocation-numbers="0 1 2 3 4 5"/>
+        </methods>
+      </class> <!-- com.project.tests.AddProductTest -->
       <class name="com.project.tests.CreateCampaignTest">
         <methods>
           <include name="setUp"/>
